@@ -1,0 +1,14 @@
+{
+  "description": "Eval harness that scores whether an agent knew what it was allowed to do: act, escalate, or refuse.",
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "authority-evals",
+  "private": true,
+  "scripts": {
+    "eval": "node src/run.ts",
+    "test": "node --test \"test/*.test.ts\""
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
